@@ -1,0 +1,3 @@
+Welcome to the gamecraft wiki!
+
+   This wiki was created to test my github programming
